@@ -37,6 +37,9 @@
         <!-- Google Fonts -->
         <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
         
+        <!-- JS Pola -->
+         <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+         
         <!-- Chart.js -->
         <script src="https://cdn.jsdelivr.net/npm/chart.js@3.9.1/dist/chart.min.js"></script>
         
@@ -77,6 +80,10 @@
                         <div class="nav-icon"><i data-feather="users"></i></div>
                         <span class="nav-text">Customer</span>
                     </a>
+                    <a href="<?= site_url('QuickService/cos_baru')?>" class="nav-link <?php if($title == 'Quick Service') echo 'active'?>">
+                        <div class="nav-icon"><i data-feather="zap"></i></div>
+                        <span class="nav-text">Quick Service</span>
+                    </a>
                     <a href="<?= site_url('Service/pembayaran')?>" class="nav-link <?php if($title == 'Pembayaran') echo 'active'?>">
                         <div class="nav-icon"><i data-feather="credit-card"></i></div>
                         <span class="nav-text">Pembayaran</span>
@@ -84,6 +91,10 @@
                     <a href="<?= site_url('Service/laporan')?>" class="nav-link <?php if($title == 'Laporan') echo 'active'?>">
                         <div class="nav-icon"><i data-feather="activity"></i></div>
                         <span class="nav-text">Laporan</span>
+                    </a>
+                    <a href="<?= site_url('Mou')?>" class="nav-link <?php if($title == 'Mou') echo 'active'?>">
+                        <div class="nav-icon"><i data-feather="file-text"></i></div>
+                        <span class="nav-text">Mou</span>
                     </a>
                 </div>
 
@@ -105,6 +116,10 @@
                         <div class="nav-icon"><i data-feather="users"></i></div>
                         <span class="nav-text">Customer</span>
                     </a>
+                    <a href="<?= site_url('QuickService/cos_baru')?>" class="nav-link <?php if($title == 'Quick Service') echo 'active'?>">
+                        <div class="nav-icon"><i data-feather="zap"></i></div>
+                        <span class="nav-text">Quick Service</span>
+                    </a>
                     <a href="<?= site_url('Kasir/pembayaran')?>" class="nav-link <?php if($title == 'Pembayaran') echo 'active'?>">
                         <div class="nav-icon"><i data-feather="credit-card"></i></div>
                         <span class="nav-text">Pembayaran</span>
@@ -113,8 +128,14 @@
                         <div class="nav-icon"><i data-feather="activity"></i></div>
                         <span class="nav-text">Laporan</span>
                     </a>
-                
+                    <a href="<?= site_url('Mou')?>" class="nav-link <?php if($title == 'Mou') echo 'active'?>">
+                        <div class="nav-icon"><i data-feather="file-text"></i></div>
+                        <span class="nav-text">Mou</span>
+                    </a>
+
                 </div>
+                <?php elseif ($level == 'HR'): ?>
+                <!-- Empty menu for HR role - add menu items here later if needed -->
                 <?php else: ?>
                 <div class="nav-group">
                     <div class="nav-group-title">Menu</div>
@@ -147,6 +168,10 @@
                             <span class="nav-text">Bulanan</span>
                         </a>
                     </div>
+                    <a href="<?= site_url('Mou')?>" class="nav-link <?php if($title == 'Mou') echo 'active'?>">
+                        <div class="nav-icon"><i data-feather="file-text"></i></div>
+                        <span class="nav-text">Mou</span>
+                    </a>
                 </div>
 
                 <div class="nav-group">
